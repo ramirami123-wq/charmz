@@ -1,0 +1,337 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "empty-space": {
+      "type": "empty-space",
+      "settings": {
+        "desktop_height": 36,
+        "mobile_height": 16
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "custom_liquid_Q4eMAn": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .star-review-wrapper {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    flex-shrink: 0;\n  }\n  .star-icons svg {\n    width: 20px;\n    height: 20px;\n    fill: #f5a623; /* gold/orange to match original */\n  }\n  .review-text {\n    font-size: 16px;\n    font-weight: 500;\n    color: #333;\n    white-space: nowrap;\n  }\n  @media (max-width: 480px) {\n    .star-review-wrapper {\n      flex-direction: row;\n      justify-content: center;\n    }\n    .review-text {\n      font-size: 15px;\n    }\n  }\n</style>\n<div class=\"star-review-wrapper\">\n  <div class=\"star-icons\">\n    <!-- 5 Rounded Stars -->\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z\"/></svg>\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z\"/></svg>\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z\"/></svg>\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z\"/></svg>\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z\"/></svg>\n  </div>\n  <div class=\"review-text\">\n    <strong>5</strong> by <strong>394+</strong> Customers\n  </div>\n</div>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_size": "h1",
+            "show_price": false,
+            "price_size": "medium"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_size": "medium",
+            "show_badges": true,
+            "sale_badge_basis": "auto"
+          }
+        },
+        "custom_liquid_yRQmCt": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .skin-benefits-block {\n    font-family: Arial, Helvetica, sans-serif;\n    max-width: 700px;\n  }\n\n  .benefits-heading {\n    font-size: 15px;\n    line-height: 1.5;\n    color: #1a1a1a;\n    margin: 0 0 20px 0;\n  }\n\n  .benefits-grid {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 18px 24px;\n  }\n\n  .benefit-item {\n    display: flex;\n    align-items: flex-start;\n    gap: 12px;\n  }\n\n  .benefit-icon {\n    flex-shrink: 0;\n    width: 40px;\n    height: 40px;\n    border-radius: 50%;\n    background: #fbead9;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n\n  .benefit-icon svg {\n    width: 20px;\n    height: 20px;\n  }\n\n  .benefit-text {\n    font-size: 14px;\n    line-height: 1.4;\n    color: #1a1a1a;\n    font-weight: 600;\n    margin: 0;\n  }\n\n  /* Mobile: everything scaled down ~25% */\n  @media (max-width: 480px) {\n    .benefits-heading {\n      font-size: 11px;\n      margin-bottom: 15px;\n    }\n\n    .benefits-grid {\n      grid-template-columns: 1fr;\n      gap: 12px;\n    }\n\n    .benefit-item {\n      gap: 9px;\n    }\n\n    .benefit-icon {\n      width: 30px;\n      height: 30px;\n    }\n\n    .benefit-icon svg {\n      width: 15px;\n      height: 15px;\n    }\n\n    .benefit-text {\n      font-size: 10.5px;\n    }\n  }\n</style>"
+          }
+        },
+        "text_XfnRxT": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Transform your face with this vegan, cruelty-free foundation designed to deliver the perfect match of your skin tone.",
+            "text_style": "body"
+          }
+        },
+        "custom_liquid_H9DXEK": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"breath-benefits-block\">\n  <p class=\"benefits-heading\">\n    Mints and mouthwash only cover bad breath for a few minutes. This works from the inside, so you can talk, laugh and get close to people all day without thinking about your breath.\n  </p>\n\n  <div class=\"benefits-grid\">\n    <div class=\"benefit-item\">\n      <div class=\"benefit-icon\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n          <path d=\"M10 3.5c-3.3 0-5.8 2.4-5.8 5.6 0 1.4.4 2.4 1 3.4L4 14.7h1.6v2.1c0 .9.7 1.6 1.6 1.6h1.6v2.6\"/>\n          <path d=\"M10 3.5c2.4 0 4.3 1.6 4.3 3.9\"/>\n          <circle cx=\"16\" cy=\"12.4\" r=\"1.2\"/>\n          <circle cx=\"19\" cy=\"10.6\" r=\"1.6\"/>\n          <circle cx=\"19.4\" cy=\"14.6\" r=\"1.3\"/>\n        </svg>\n      </div>\n      <p class=\"benefit-text\">Eliminates bad breath</p>\n    </div>\n\n    <div class=\"benefit-item\">\n      <div class=\"benefit-icon\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n          <circle cx=\"12\" cy=\"5.5\" r=\"2.3\"/>\n          <path d=\"M8 21v-7.5c0-2.2 1.8-4 4-4s4 1.8 4 4V21\"/>\n          <path d=\"M4.5 8c-.8.8-.8 1.7 0 2.5s.8 1.7 0 2.5\"/>\n          <path d=\"M19.5 8c.8.8.8 1.7 0 2.5s-.8 1.7 0 2.5\"/>\n        </svg>\n      </div>\n      <p class=\"benefit-text\">Fights body odor</p>\n    </div>\n\n    <div class=\"benefit-item\">\n      <div class=\"benefit-icon\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n          <circle cx=\"12\" cy=\"12\" r=\"9\"/>\n          <circle cx=\"12\" cy=\"12\" r=\"3\"/>\n          <path d=\"M12 6.5v2.5M12 15v2.5M6.5 12H9M15 12h2.5\"/>\n          <path d=\"M5.6 5.6l12.8 12.8\"/>\n        </svg>\n      </div>\n      <p class=\"benefit-text\">Removes toxins &amp; bacteria</p>\n    </div>\n\n    <div class=\"benefit-item\">\n      <div class=\"benefit-icon\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n          <path d=\"M9 21v-3H7.3c-.9 0-1.6-.7-1.6-1.6v-2.2H4.2l1.5-2.6c-.6-1-1-2.1-1-3.4C4.7 4.9 7.6 2.5 11.2 2.5c3.7 0 6.6 2.6 6.6 6.2 0 2-.9 3.6-2.3 4.8V21\"/>\n          <path d=\"M11.3 11V6.5M9.5 8.3l1.8-1.8 1.8 1.8\"/>\n        </svg>\n      </div>\n      <p class=\"benefit-text\">Boosts confidence</p>\n    </div>\n  </div>\n</div>\n\n<style>\n  .breath-benefits-block {\n    font-family: Arial, Helvetica, sans-serif;\n    max-width: 700px;\n  }\n\n  .breath-benefits-block .benefits-heading {\n    font-size: 15px;\n    line-height: 1.5;\n    color: #1a1a1a;\n    margin: 0 0 20px 0;\n  }\n\n  .breath-benefits-block .benefits-grid {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 18px 24px;\n  }\n\n  .breath-benefits-block .benefit-item {\n    display: flex;\n    align-items: center;\n    gap: 12px;\n  }\n\n  .breath-benefits-block .benefit-icon {\n    flex-shrink: 0;\n    width: 40px;\n    height: 40px;\n    border-radius: 50%;\n    background: #e8edd3;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n\n  .breath-benefits-block .benefit-icon svg {\n    width: 20px;\n    height: 20px;\n  }\n\n  .breath-benefits-block .benefit-text {\n    font-size: 14px;\n    line-height: 1.4;\n    color: #1a1a1a;\n    font-weight: 600;\n    margin: 0;\n  }\n\n  @media (max-width: 480px) {\n    .breath-benefits-block .benefits-heading {\n      font-size: 12px;\n      margin-bottom: 16px;\n    }\n\n    .breath-benefits-block .benefits-grid {\n      grid-template-columns: 1fr;\n      gap: 13px;\n    }\n\n    .breath-benefits-block .benefit-item {\n      gap: 10px;\n    }\n\n    .breath-benefits-block .benefit-icon {\n      width: 33px;\n      height: 33px;\n    }\n\n    .breath-benefits-block .benefit-icon svg {\n      width: 16.5px;\n      height: 16.5px;\n    }\n\n    .breath-benefits-block .benefit-text {\n      font-size: 11.5px;\n    }\n  }\n</style>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "disabled": true,
+          "settings": {
+            "show_variant_labels": true,
+            "picker_type": "dropdown",
+            "enable_color_swatches": true,
+            "swatches_source": "file",
+            "swatch_type": "round",
+            "enable_swatch_cross": true,
+            "enable_swatch_unavailable_click": false,
+            "size_chart": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": false,
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "custom_liquid_PigjTJ": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"stock-alert\">\n  <div class=\"stock-alert-icon\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\">\n      <circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#e53935\"/>\n      <path d=\"M12 6.5v7\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n      <circle cx=\"12\" cy=\"17.3\" r=\"1.4\" fill=\"#fff\"/>\n    </svg>\n  </div>\n  <div class=\"stock-alert-content\">\n    <p class=\"stock-alert-heading\">WARNING: Low Stock Notice</p>\n    <p class=\"stock-alert-text\">\n      This product sold out 12 times last year. We encourage you to take advantage of the limited Black Friday Sale and buy now.\n    </p>\n  </div>\n</div>\n\n<style>\n  .stock-alert {\n    display: flex;\n    align-items: flex-start;\n    gap: 14px;\n    background: #fff1f1;\n    border: 1px dashed #f08a8a;\n    border-radius: 10px;\n    padding: 16px 20px;\n    font-family: \"Montserrat\", Arial, Helvetica, sans-serif;\n    max-width: 760px;\n    box-sizing: border-box;\n  }\n\n  .stock-alert-icon {\n    flex-shrink: 0;\n    width: 24px;\n    height: 24px;\n    margin-top: 1px;\n  }\n\n  .stock-alert-icon svg {\n    width: 100%;\n    height: 100%;\n    display: block;\n  }\n\n  .stock-alert-content {\n    min-width: 0;\n  }\n\n  .stock-alert-heading {\n    font-size: 18px;\n    font-weight: 700;\n    color: #b71c1c;\n    margin: 0 0 6px 0;\n  }\n\n  .stock-alert-text {\n    font-size: 15px;\n    line-height: 1.5;\n    color: #c62828;\n    margin: 0;\n  }\n\n  @media (max-width: 480px) {\n    .stock-alert {\n      gap: 10px;\n      padding: 12px 14px;\n      border-radius: 8px;\n    }\n\n    .stock-alert-icon {\n      width: 20px;\n      height: 20px;\n    }\n\n    .stock-alert-heading {\n      font-size: 14.5px;\n      margin-bottom: 4px;\n    }\n\n    .stock-alert-text {\n      font-size: 12.5px;\n      line-height: 1.45;\n    }\n  }\n</style>"
+          }
+        },
+        "related_buttons": {
+          "type": "related_buttons",
+          "disabled": true,
+          "settings": {
+            "show_icons": false
+          }
+        },
+        "sticky_cart": {
+          "type": "sticky_cart",
+          "settings": {
+            "show_quantity_selector": false
+          }
+        }
+      },
+      "block_order": [
+        "custom_liquid_Q4eMAn",
+        "title",
+        "price",
+        "custom_liquid_yRQmCt",
+        "text_XfnRxT",
+        "custom_liquid_H9DXEK",
+        "variant_picker",
+        "buy_buttons",
+        "custom_liquid_PigjTJ",
+        "related_buttons",
+        "sticky_cart"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "media_position": "left",
+        "media_size": "medium",
+        "gallery_layout": "thumbnail_slider",
+        "image_ratio": "adapt",
+        "show_featured_media": false,
+        "show_thumbnails": true,
+        "hide_variants": true,
+        "enable_image_zoom": true,
+        "enable_video_looping": false,
+        "mobile_image_ratio": "adapt_first",
+        "show_mobile_thumbnails": true,
+        "padding_top": 0,
+        "padding_bottom": 72
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "product_list_limit": 4,
+        "show_divider": false,
+        "heading": "You May Also Like",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "heading_tag": "h2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "image_ratio": "portrait",
+        "image_position": "center center",
+        "enable_image_fill": true,
+        "show_secondary_image": true,
+        "show_vendor": true,
+        "show_rating": true,
+        "show_quick_buy": true,
+        "enable_quick_view": true,
+        "enable_color_swatches": true,
+        "enable_countdown": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_cqKTNy": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"breath-reviews-section\">\n \n\n  <h2 class=\"jlr-heading\">\n    Customer <span class=\"jlr-highlight\">Reviews</span>\n  </h2>\n\n  <div class=\"jlr-grid\">\n    <div class=\"jlr-card\">\n     \n      <div class=\"jlr-header\">\n        <span class=\"jlr-name\">Lina, 34 <em class=\"jlr-tag\"></em></span>\n        <span class=\"jlr-stars\">★★★★★</span>\n      </div>\n      <p class=\"jlr-text\">\n        \"I used to keep mints in every bag and still felt nervous talking up close. After a few weeks I stopped reaching for them. Meetings feel a lot less stressful now.\"\n      </p>\n    </div>\n\n    <div class=\"jlr-card\">\n      \n      <div class=\"jlr-header\">\n        <span class=\"jlr-name\">Karim, 41 <em class=\"jlr-tag\"></em></span>\n        <span class=\"jlr-stars\">★★★★★</span>\n      </div>\n      <p class=\"jlr-text\">\n        \"Mouthwash only lasted until my morning coffee. With this, my breath stays fresher through the afternoon. Easy to add to my routine too.\"\n      </p>\n    </div>\n\n    <div class=\"jlr-card\">\n   \n      <div class=\"jlr-header\">\n        <span class=\"jlr-name\">Sara, 29 <em class=\"jlr-tag\"></em></span>\n        <span class=\"jlr-stars\">★★★★★</span>\n      </div>\n      <p class=\"jlr-text\">\n        \"I bought it for my breath but noticed I felt fresher overall after the gym. I'm on my second jar and I'm keeping it.\"\n      </p>\n    </div>\n\n    <div class=\"jlr-card\">\n   \n      <div class=\"jlr-header\">\n        <span class=\"jlr-name\">Omar, 46 <em class=\"jlr-tag\"></em></span>\n        <span class=\"jlr-stars\">★★★★★</span>\n      </div>\n      <p class=\"jlr-text\">\n        \"I was skeptical because nothing had worked long-term before. It took about two weeks to notice, but now I don't think about my breath when I talk to people.\"\n      </p>\n    </div>\n\n    <div class=\"jlr-card\">\n    \n      <div class=\"jlr-header\">\n        <span class=\"jlr-name\">Maya, 38 <em class=\"jlr-tag\"></em></span>\n        <span class=\"jlr-stars\">★★★★★</span>\n      </div>\n      <p class=\"jlr-text\">\n        \"Morning breath was my biggest insecurity. Waking up and not feeling the need to rush to the bathroom before saying good morning is honestly a small win every day.\"\n      </p>\n    </div>\n\n    <div class=\"jlr-card\">\n  \n      <div class=\"jlr-header\">\n        <span class=\"jlr-name\">Hadi, 33 <em class=\"jlr-tag\"></em></span>\n        <span class=\"jlr-stars\">★★★★☆</span>\n      </div>\n      <p class=\"jlr-text\">\n        \"Taste took a few days to get used to, but it's mild. Breath feels cleaner after long workdays, especially after coffee. Would like a bigger jar option.\"\n      </p>\n    </div>\n\n    <div class=\"jlr-card\">\n      \n      <div class=\"jlr-header\">\n        <span class=\"jlr-name\">Rita, 51 <em class=\"jlr-tag\"></em></span>\n        <span class=\"jlr-stars\">★★★★★</span>\n      </div>\n      <p class=\"jlr-text\">\n        \"My grandkids hug me without me worrying anymore. Simple to take, and I like that it's sugar-free and vegan.\"\n      </p>\n    </div>\n\n    <div class=\"jlr-card\">\n     \n      <div class=\"jlr-header\">\n        <span class=\"jlr-name\">Jad, 27 <em class=\"jlr-tag\"></em></span>\n        <span class=\"jlr-stars\">★★★★★</span>\n      </div>\n      <p class=\"jlr-text\">\n        \"Got it before a first date and kept using it. I feel way more confident leaning in to talk now, no gum needed.\"\n      </p>\n    </div>\n  </div>\n\n  \n</div>\n\n<style>\n  .breath-reviews-section {\n    font-family: Arial, Helvetica, sans-serif;\n    padding: 20px;\n    box-sizing: border-box;\n    width: 100%;\n    max-width: 100vw;\n    overflow-x: hidden;\n  }\n\n  .breath-reviews-section * {\n    box-sizing: border-box;\n  }\n\n  .breath-reviews-section .jlr-disclaimer-box {\n    max-width: 1400px;\n    margin: 0 auto 24px;\n    padding: 16px 20px;\n    background: #fff4d6;\n    border: 2px solid #e0a800;\n    border-radius: 10px;\n    color: #4a3b00;\n    font-size: 15px;\n    line-height: 1.5;\n    text-align: center;\n  }\n\n  .breath-reviews-section .jlr-disclaimer-box strong {\n    display: block;\n    font-size: 18px;\n    margin-bottom: 4px;\n  }\n\n  .breath-reviews-section .jlr-heading {\n    text-align: center;\n    font-size: 32px;\n    font-weight: 800;\n    color: #1f2a22;\n    margin: 0 0 30px 0;\n  }\n\n  .breath-reviews-section .jlr-highlight {\n    background: #6f8a3c;\n    color: #fff;\n    padding: 4px 12px;\n    border-radius: 4px;\n    white-space: nowrap;\n  }\n\n  .breath-reviews-section .jlr-grid {\n    display: grid;\n    grid-template-columns: repeat(4, minmax(0, 1fr));\n    gap: 16px;\n    max-width: 1400px;\n    margin: 0 auto;\n    width: 100%;\n  }\n\n  .breath-reviews-section .jlr-card {\n    background: #f3f6ea;\n    border-radius: 10px;\n    padding: 20px;\n    min-width: 0;\n  }\n\n  .breath-reviews-section .jlr-badge {\n    display: inline-block;\n    font-size: 11px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.5px;\n    color: #8a5a00;\n    background: #fff4d6;\n    border: 1px solid #e0a800;\n    border-radius: 4px;\n    padding: 2px 8px;\n    margin-bottom: 10px;\n  }\n\n  .breath-reviews-section .jlr-header {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 8px;\n    margin-bottom: 12px;\n    flex-wrap: wrap;\n  }\n\n  .breath-reviews-section .jlr-name {\n    font-size: 15px;\n    font-weight: 700;\n    color: #1f2a22;\n  }\n\n  .breath-reviews-section .jlr-tag {\n    display: block;\n    font-size: 11px;\n    font-weight: 400;\n    font-style: italic;\n    color: #8a5a00;\n  }\n\n  .breath-reviews-section .jlr-stars {\n    color: #6f8a3c;\n    font-size: 14px;\n    letter-spacing: 1px;\n  }\n\n  .breath-reviews-section .jlr-text {\n    font-size: 14px;\n    line-height: 1.5;\n    color: #1f2a22;\n    margin: 0;\n    overflow-wrap: break-word;\n    word-break: break-word;\n  }\n\n  .breath-reviews-section .jlr-footnote {\n    max-width: 900px;\n    margin: 20px auto 0;\n    text-align: center;\n    font-size: 12px;\n    line-height: 1.5;\n    color: #6b7266;\n  }\n\n  @media (max-width: 900px) {\n    .breath-reviews-section .jlr-grid {\n      grid-template-columns: repeat(2, minmax(0, 1fr));\n    }\n  }\n\n  @media (max-width: 480px) {\n    .breath-reviews-section .jlr-disclaimer-box {\n      font-size: 13px;\n      padding: 12px 14px;\n    }\n\n    .breath-reviews-section .jlr-disclaimer-box strong {\n      font-size: 15px;\n    }\n\n    .breath-reviews-section .jlr-heading {\n      font-size: 22px;\n      margin-bottom: 20px;\n    }\n\n    .breath-reviews-section .jlr-grid {\n      grid-template-columns: minmax(0, 1fr);\n      gap: 12px;\n    }\n\n    .breath-reviews-section .jlr-card {\n      padding: 16px;\n    }\n\n    .breath-reviews-section .jlr-name {\n      font-size: 13px;\n    }\n\n    .breath-reviews-section .jlr-text {\n      font-size: 12.5px;\n    }\n\n    .breath-reviews-section .jlr-footnote {\n      font-size: 10.5px;\n      margin-top: 16px;\n    }\n  }\n</style>",
+        "full_width": false,
+        "show_divider": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "scrolling_promotion_6Xj9FQ": {
+      "type": "scrolling-promotion",
+      "blocks": {
+        "announcement_QJYrYr": {
+          "type": "announcement",
+          "settings": {
+            "icon": "none",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "text": "FREE DELIVERY ALL OVER LEBANON",
+            "text_size": 20,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_QJYrYr"
+      ],
+      "name": "t:sections.scrolling-promotion.presets.name",
+      "settings": {
+        "direction": "left",
+        "speed": 1.6,
+        "show_divider": false,
+        "use_custom_colors": true,
+        "colors_icon": "#ffffff",
+        "colors_text": "#000000",
+        "colors_background": "#f5d37d",
+        "gradient_background": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_X6KRyA": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Y6bCpT": {
+          "type": "heading",
+          "settings": {
+            "heading": "Natural-Looking Freckles (No Skill, No Effort)",
+            "heading_size": "h1",
+            "heading_tag": "h2"
+          }
+        },
+        "text_fXwrbU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tired of <strong>uneven </strong>dots, streaky pencils, or freckles that look fake by lunchtime? This multi-point freckle stamp was built for real <strong>humans </strong>— not makeup artists.</p>",
+            "text_size": "typeset2",
+            "secondary_color": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Y6bCpT",
+        "text_fXwrbU"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/73869677-F4A8-4401-8032-7FD4C16C25BD_1060x_0331b5a5-d549-4c42-aed4-bc24160e24f9.png",
+        "image_position": "center center",
+        "layout": "image_first",
+        "text_box_position": "middle",
+        "text_alignment": "left",
+        "image_ratio": "650px",
+        "enlarge_content": false,
+        "full_width": false,
+        "show_divider": false,
+        "image_behavior": "none",
+        "mobile_layout": "image_first",
+        "mobile_text_alignment": "left",
+        "mobile_image_ratio": "auto",
+        "enable_video_looping": false,
+        "video_url": "",
+        "use_custom_colors": false,
+        "colors_button_label": "#ffffff",
+        "colors_button_background": "#1a1b18",
+        "colors_text": "#212326",
+        "colors_background": "#ffffff",
+        "gradient_background": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "scrolling_promotion_pD6Mdt": {
+      "type": "scrolling-promotion",
+      "blocks": {
+        "announcement_CR4hbT": {
+          "type": "announcement",
+          "settings": {
+            "icon": "none",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "text": "FREE DELIVERY ALL OVER LEBANON",
+            "text_size": 20,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_CR4hbT"
+      ],
+      "disabled": true,
+      "name": "t:sections.scrolling-promotion.presets.name",
+      "settings": {
+        "direction": "left",
+        "speed": 1.6,
+        "show_divider": false,
+        "use_custom_colors": true,
+        "colors_icon": "#ffffff",
+        "colors_text": "#000000",
+        "colors_background": "#e7d5c7",
+        "gradient_background": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "custom_liquid_QWbLRi": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"breath-fade-section\">\n  <div class=\"fade-image\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0957/2981/1738/files/WH_WhispProductVisuals_1_copyArtboard1_99930b72-66b3-45ea-b437-c390dfdcdb13.webp?v=1795259058\" alt=\"Anti-bad breath herbal gel jar\" loading=\"lazy\">\n  </div>\n\n  <div class=\"fade-content\">\n    <h2 class=\"fade-heading\">\n      Made To Fight <span class=\"highlight\">Bad Breath &amp; Body Odor</span>\n    </h2>\n\n    <p class=\"fade-text\">\n      Meet the daily gel made for the bad breath and body odor that mints, gum and mouthwash only cover up.\n    </p>\n\n    <p class=\"fade-text\">\n      Most quick fixes only work on the surface and wear off within minutes. This gel works from the inside, every day, so you stay fresh from your morning coffee to your last conversation at night.\n    </p>\n\n    <p class=\"fade-text\">\n      Just a small spoonful as part of your daily routine, and you'll feel fresher as the days go by. No sugar, no harsh taste, no hiding your breath anymore.\n    </p>\n\n    <div class=\"fade-highlights\">\n      <div class=\"highlight-item\">\n        <span class=\"sparkle\">✦</span>\n        <span>Fresher breath all day</span>\n      </div>\n      <div class=\"highlight-item\">\n        <span class=\"sparkle\">✦</span>\n        <span>Fights body odor from within</span>\n      </div>\n    </div>\n  </div>\n</div>\n\n<style>\n  .breath-fade-section {\n    display: flex;\n    align-items: stretch;\n    gap: 40px;\n    font-family: Arial, Helvetica, sans-serif;\n    max-width: 1200px;\n    margin: 0 auto;\n    box-sizing: border-box;\n    border-top: 3px solid #9fb06c;\n    padding-top: 20px;\n  }\n\n  .breath-fade-section .fade-image {\n    flex: 1;\n    min-width: 0;\n  }\n\n  .breath-fade-section .fade-image img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    border-radius: 4px;\n  }\n\n  .breath-fade-section .fade-content {\n    flex: 1;\n    min-width: 0;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n    padding: 20px 0;\n  }\n\n  .breath-fade-section .fade-heading {\n    font-size: 26px;\n    font-weight: 800;\n    color: #1f2a22;\n    line-height: 1.3;\n    margin: 0 0 20px 0;\n  }\n\n  .breath-fade-section .highlight {\n    background: #6f8a3c;\n    color: #fff;\n    padding: 2px 8px;\n    box-decoration-break: clone;\n    -webkit-box-decoration-break: clone;\n  }\n\n  .breath-fade-section .fade-text {\n    font-size: 15px;\n    line-height: 1.6;\n    color: #1f2a22;\n    margin: 0 0 16px 0;\n  }\n\n  .breath-fade-section .fade-highlights {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 24px;\n    margin-top: 8px;\n  }\n\n  .breath-fade-section .highlight-item {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    font-size: 14px;\n    font-weight: 600;\n    color: #1f2a22;\n  }\n\n  .breath-fade-section .sparkle {\n    color: #6f8a3c;\n    font-size: 16px;\n    flex-shrink: 0;\n  }\n\n  @media (max-width: 768px) {\n    .breath-fade-section {\n      flex-direction: column;\n      gap: 20px;\n    }\n\n    .breath-fade-section .fade-heading {\n      font-size: 19px;\n      margin-bottom: 14px;\n    }\n\n    .breath-fade-section .fade-text {\n      font-size: 13px;\n      margin-bottom: 12px;\n    }\n\n    .breath-fade-section .fade-highlights {\n      gap: 14px;\n    }\n\n    .breath-fade-section .highlight-item {\n      font-size: 12.5px;\n    }\n\n    .breath-fade-section .fade-content {\n      padding: 0;\n    }\n  }\n</style>",
+        "full_width": false,
+        "show_divider": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_PyWqQE": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"ddm-section\">\n  <!-- Shared gear icon (defined once, reused in each card) -->\n  <svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\">\n    <symbol id=\"ddm-gears\" viewBox=\"0 0 48 48\">\n      <g fill=\"none\" stroke=\"#3d4a3a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n        <g transform=\"translate(6 6) scale(0.62)\">\n          <circle cx=\"12\" cy=\"12\" r=\"3\"/>\n          <path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>\n        </g>\n        <g transform=\"translate(25 13) scale(0.5)\">\n          <circle cx=\"12\" cy=\"12\" r=\"3\"/>\n          <path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>\n        </g>\n        <g transform=\"translate(15 27) scale(0.45)\">\n          <circle cx=\"12\" cy=\"12\" r=\"3\"/>\n          <path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.820l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>\n        </g>\n      </g>\n    </symbol>\n    <symbol id=\"ddm-x\" viewBox=\"0 0 24 24\">\n      <path d=\"M5 5l14 14M19 5L5 19\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    </symbol>\n  </svg>\n\n  <h2 class=\"ddm-heading\">Traditional External Deodorizing Methods</h2>\n\n  <div class=\"ddm-grid\">\n\n    <!-- Deodorant -->\n    <div class=\"ddm-card\">\n      <div class=\"ddm-top\">\n        <img class=\"ddm-img\" src=\"https://cdn.shopify.com/s/files/1/0957/2981/1738/files/deo.avif?v=1795259365\" alt=\"Roll-on deodorant\" loading=\"lazy\">\n        <h3 class=\"ddm-title\">Deodorant &amp; Antiperspirants</h3>\n      </div>\n      <div class=\"ddm-desc\">\n        <span class=\"ddm-desc-icon\"><svg><use href=\"#ddm-gears\"/></svg></span>\n        <p>Masks odor with fragrance or reduces sweat with aluminum compounds.</p>\n      </div>\n      <div class=\"ddm-limits\">\n        <p class=\"ddm-limits-title\">Limitations:</p>\n        <ul>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>Only works on the skin surface.</span></li>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>Does not eliminate odor-causing bacteria.</span></li>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>Can irritate skin or cause allergic reactions.</span></li>\n        </ul>\n      </div>\n    </div>\n\n    <!-- Mouthwash -->\n    <div class=\"ddm-card\">\n      <div class=\"ddm-top\">\n        <img class=\"ddm-img\" src=\"https://cdn.shopify.com/s/files/1/0957/2981/1738/files/mouthwash.avif?v=1795259408\" alt=\"Mouthwash bottle\" loading=\"lazy\">\n        <h3 class=\"ddm-title\">Mouthwash</h3>\n      </div>\n      <div class=\"ddm-desc\">\n        <span class=\"ddm-desc-icon\"><svg><use href=\"#ddm-gears\"/></svg></span>\n        <p>Temporarily kills bacteria in the mouth and freshens breath.</p>\n      </div>\n      <div class=\"ddm-limits\">\n        <p class=\"ddm-limits-title\">Limitations:</p>\n        <ul>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>Only treats bad breath, not systemic causes.</span></li>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>Can disrupt the natural oral bacteria balance.</span></li>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>Alcohol-based formulas may cause dry mouth.</span></li>\n        </ul>\n      </div>\n    </div>\n\n    <!-- Mints & Gum -->\n    <div class=\"ddm-card\">\n      <div class=\"ddm-top\">\n        <img class=\"ddm-img\" src=\"https://cdn.shopify.com/s/files/1/0957/2981/1738/files/mintsandgum.avif?v=1795259450\" alt=\"Mints and chewing gum\" loading=\"lazy\">\n        <h3 class=\"ddm-title\">Mints &amp; Gum</h3>\n      </div>\n      <div class=\"ddm-desc\">\n        <span class=\"ddm-desc-icon\"><svg><use href=\"#ddm-gears\"/></svg></span>\n        <p>Stimulates saliva to help neutralize acids and wash away food particles.</p>\n      </div>\n      <div class=\"ddm-limits\">\n        <p class=\"ddm-limits-title\">Limitations:</p>\n        <ul>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>Temporary solution, doesn't address bacterial causes.</span></li>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>Sugar-containing gums can promote tooth decay.</span></li>\n          <li><svg><use href=\"#ddm-x\"/></svg><span>No effect on body odor.</span></li>\n        </ul>\n      </div>\n    </div>\n\n  </div>\n</div>\n\n<style>\n  .ddm-section {\n    font-family: \"Montserrat\", Arial, Helvetica, sans-serif;\n    background: linear-gradient(180deg, #f8f9ef 0%, #eef2dc 100%);\n    padding: 24px 16px 32px;\n    box-sizing: border-box;\n    width: 100%;\n  }\n\n  .ddm-section * { box-sizing: border-box; }\n\n  .ddm-heading {\n    text-align: center;\n    font-size: 38px;\n    font-weight: 500;\n    color: #1f3320;\n    margin: 0 0 40px 0;\n    letter-spacing: 0.5px;\n    line-height: 1.25;\n  }\n\n  .ddm-grid {\n    display: grid;\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 30px;\n    max-width: 1560px;\n    margin: 0 auto;\n  }\n\n  .ddm-card {\n    background: rgba(255, 255, 255, 0.55);\n    border-radius: 10px;\n    padding: 14px 14px 16px;\n    display: flex;\n    flex-direction: column;\n    min-width: 0;\n  }\n\n  .ddm-top {\n    display: flex;\n    align-items: center;\n    gap: 24px;\n    min-height: 130px;\n    padding: 0 10px 10px;\n  }\n\n  .ddm-img {\n    width: 130px;\n    height: 125px;\n    object-fit: contain;\n    flex-shrink: 0;\n    display: block;\n  }\n\n  .ddm-title {\n    font-size: 24px;\n    font-weight: 500;\n    color: #1a1a1a;\n    margin: 0;\n    line-height: 1.35;\n    letter-spacing: 0.4px;\n  }\n\n  .ddm-desc {\n    display: flex;\n    align-items: center;\n    gap: 16px;\n    background: #fff;\n    border-radius: 8px 8px 0 0;\n    padding: 18px 16px;\n  }\n\n  .ddm-desc-icon {\n    flex-shrink: 0;\n    width: 52px;\n    height: 52px;\n    border-radius: 50%;\n    background: #e3eac8;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n\n  .ddm-desc-icon svg {\n    width: 40px;\n    height: 40px;\n  }\n\n  .ddm-desc p {\n    margin: 0;\n    font-size: 17px;\n    line-height: 1.5;\n    color: #2a2a2a;\n    letter-spacing: 0.3px;\n  }\n\n  .ddm-limits {\n    flex: 1;\n    background: #d9cbb6;\n    border-radius: 0 0 8px 8px;\n    padding: 16px 16px 24px;\n  }\n\n  .ddm-limits-title {\n    font-size: 17px;\n    font-weight: 600;\n    color: #1a1a1a;\n    margin: 0 0 16px 0;\n    letter-spacing: 0.3px;\n  }\n\n  .ddm-limits ul {\n    list-style: none;\n    margin: 0;\n    padding: 0;\n  }\n\n  .ddm-limits li {\n    display: flex;\n    align-items: flex-start;\n    gap: 14px;\n    font-size: 15px;\n    line-height: 1.5;\n    color: #2a2a2a;\n    letter-spacing: 0.4px;\n    margin: 0 0 10px 0;\n  }\n\n  .ddm-limits li:last-child { margin-bottom: 0; }\n\n  .ddm-limits li svg {\n    flex-shrink: 0;\n    width: 22px;\n    height: 22px;\n    margin-top: 1px;\n  }\n\n  /* Tablet: stack cards */\n  @media (max-width: 1000px) {\n    .ddm-heading { font-size: 30px; margin-bottom: 28px; }\n    .ddm-grid {\n      grid-template-columns: minmax(0, 1fr);\n      max-width: 560px;\n      gap: 20px;\n    }\n  }\n\n  /* Mobile */\n  @media (max-width: 480px) {\n    .ddm-section { padding: 18px 12px 24px; }\n    .ddm-heading { font-size: 22px; margin-bottom: 20px; }\n    .ddm-top { min-height: 0; gap: 16px; padding: 0 4px 10px; }\n    .ddm-img { width: 80px; height: 80px; }\n    .ddm-title { font-size: 18px; }\n    .ddm-desc { gap: 12px; padding: 14px 12px; }\n    .ddm-desc-icon { width: 42px; height: 42px; }\n    .ddm-desc-icon svg { width: 32px; height: 32px; }\n    .ddm-desc p { font-size: 14px; }\n    .ddm-limits { padding: 14px 12px 18px; }\n    .ddm-limits-title { font-size: 15px; margin-bottom: 12px; }\n    .ddm-limits li { font-size: 13px; gap: 10px; }\n    .ddm-limits li svg { width: 18px; height: 18px; }\n  }\n</style>",
+        "full_width": true,
+        "show_divider": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_drDHVE": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"breath-why-section\">\n  <h2 class=\"why-heading\">Why Our Gel?</h2>\n\n  <div class=\"why-columns-header\">\n    <div class=\"why-col-label\"></div>\n    <div class=\"why-col-label why-col-product\">\n      <div class=\"product-icon\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 90\">\n          <rect x=\"14\" y=\"22\" width=\"32\" height=\"8\" rx=\"2\" fill=\"#6f8a3c\" stroke=\"#4f6628\" stroke-width=\"1.5\"/>\n          <path d=\"M12 32h36v42c0 4-3 7-7 7H19c-4 0-7-3-7-7V32z\" fill=\"#e3eac8\" stroke=\"#6f8a3c\" stroke-width=\"1.5\"/>\n          <rect x=\"16\" y=\"44\" width=\"28\" height=\"18\" rx=\"2\" fill=\"#fff\" stroke=\"#9fb06c\" stroke-width=\"1\"/>\n          <text x=\"30\" y=\"56\" font-size=\"7\" text-anchor=\"middle\" fill=\"#3d4a3a\" font-family=\"Arial\" font-weight=\"700\">GEL</text>\n        </svg>\n      </div>\n      <span>Our Gel</span>\n    </div>\n    <div class=\"why-col-label why-col-other\">\n      <div class=\"product-icon\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 90\">\n          <rect x=\"24\" y=\"8\" width=\"12\" height=\"8\" rx=\"1.5\" fill=\"#777\" stroke=\"#555\" stroke-width=\"1.5\"/>\n          <path d=\"M24 16h12v6c5 3 8 8 8 14v40c0 3-2 5-5 5H21c-3 0-5-2-5-5V36c0-6 3-11 8-14v-6z\" fill=\"#9aa3a8\" stroke=\"#666\" stroke-width=\"1.5\"/>\n        </svg>\n      </div>\n      <span>Mints, gum &amp; mouthwash</span>\n    </div>\n  </div>\n\n  <div class=\"why-rows\">\n    <div class=\"why-row\">\n      <div class=\"why-row-label\">How it works</div>\n      <div class=\"why-row-ours\">Works from the inside, every day</div>\n      <div class=\"why-row-other\">Covers up odor on the surface</div>\n    </div>\n\n    <div class=\"why-row\">\n      <div class=\"why-row-label\">How long it lasts</div>\n      <div class=\"why-row-ours\">Freshness that lasts all day</div>\n      <div class=\"why-row-other\">Wears off in minutes to a couple of hours</div>\n    </div>\n\n    <div class=\"why-row\">\n      <div class=\"why-row-label\">Body odor</div>\n      <div class=\"why-row-ours\">Helps with breath and body odor</div>\n      <div class=\"why-row-other\">Breath only, no effect on body odor</div>\n    </div>\n\n    <div class=\"why-row\">\n      <div class=\"why-row-label\">Routine</div>\n      <div class=\"why-row-ours\">One small daily step</div>\n      <div class=\"why-row-other\">Reapplying and carrying them all day</div>\n    </div>\n\n    <div class=\"why-row\">\n      <div class=\"why-row-label\">What's inside</div>\n      <div class=\"why-row-ours\">Sugar-free, alcohol-free, vegan</div>\n      <div class=\"why-row-other\">Sugary gum, alcohol rinses that dry your mouth</div>\n    </div>\n\n    <div class=\"why-row\">\n      <div class=\"why-row-label\">Honest about pace</div>\n      <div class=\"why-row-ours\">Fresher day by day over the first weeks</div>\n      <div class=\"why-row-other\">\"Instant\" fixes that fade fast</div>\n    </div>\n  </div>\n</div>\n\n<style>\n  .breath-why-section {\n    font-family: Arial, Helvetica, sans-serif;\n    background: #f3f6ea;\n    border-radius: 20px;\n    padding: 40px;\n    max-width: 1000px;\n    margin: 0 auto;\n    box-sizing: border-box;\n  }\n\n  .breath-why-section * { box-sizing: border-box; }\n\n  .breath-why-section .why-heading {\n    text-align: center;\n    font-size: 30px;\n    font-weight: 800;\n    color: #1f2a22;\n    margin: 0 0 24px 0;\n  }\n\n  .breath-why-section .why-columns-header {\n    display: grid;\n    grid-template-columns: 1.2fr 1fr 1fr;\n    gap: 16px;\n    align-items: end;\n    border-bottom: 2px solid #6f8a3c;\n    padding-bottom: 12px;\n    margin-bottom: 8px;\n  }\n\n  .breath-why-section .why-col-label {\n    text-align: center;\n    font-size: 16px;\n    font-weight: 700;\n    color: #1f2a22;\n  }\n\n  .breath-why-section .why-col-product span {\n    color: #4f6628;\n  }\n\n  .breath-why-section .why-col-other span {\n    color: #8a8f88;\n  }\n\n  .breath-why-section .product-icon {\n    width: 40px;\n    height: 60px;\n    margin: 0 auto 8px auto;\n  }\n\n  .breath-why-section .product-icon svg {\n    width: 100%;\n    height: 100%;\n  }\n\n  .breath-why-section .why-rows {\n    display: flex;\n    flex-direction: column;\n  }\n\n  .breath-why-section .why-row {\n    display: grid;\n    grid-template-columns: 1.2fr 1fr 1fr;\n    gap: 16px;\n    padding: 18px 0;\n    border-bottom: 1px solid #d9e0c4;\n  }\n\n  .breath-why-section .why-row:last-child {\n    border-bottom: none;\n  }\n\n  .breath-why-section .why-row-label {\n    font-size: 14px;\n    font-weight: 700;\n    color: #1f2a22;\n  }\n\n  .breath-why-section .why-row-ours {\n    font-size: 14px;\n    color: #1f2a22;\n    font-weight: 600;\n  }\n\n  .breath-why-section .why-row-other {\n    font-size: 14px;\n    color: #9a9e97;\n  }\n\n  @media (max-width: 700px) {\n    .breath-why-section {\n      padding: 20px;\n      border-radius: 14px;\n    }\n\n    .breath-why-section .why-heading {\n      font-size: 20px;\n      margin-bottom: 16px;\n    }\n\n    .breath-why-section .why-columns-header {\n      display: none;\n    }\n\n    .breath-why-section .why-row {\n      grid-template-columns: 1fr;\n      gap: 6px;\n      padding: 14px 0;\n    }\n\n    .breath-why-section .why-row-label {\n      font-size: 13px;\n    }\n\n    .breath-why-section .why-row-ours::before {\n      content: \"Our Gel: \";\n      font-weight: 700;\n      color: #4f6628;\n    }\n\n    .breath-why-section .why-row-other::before {\n      content: \"Others: \";\n      font-weight: 700;\n      color: #9a9e97;\n    }\n\n    .breath-why-section .why-row-ours,\n    .breath-why-section .why-row-other {\n      font-size: 12.5px;\n    }\n  }\n</style>",
+        "full_width": false,
+        "show_divider": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "empty-space",
+    "main",
+    "product-recommendations",
+    "custom_liquid_cqKTNy",
+    "scrolling_promotion_6Xj9FQ",
+    "image_with_text_X6KRyA",
+    "scrolling_promotion_pD6Mdt",
+    "custom_liquid_QWbLRi",
+    "custom_liquid_PyWqQE",
+    "custom_liquid_drDHVE"
+  ]
+}
