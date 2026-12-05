@@ -133,7 +133,8 @@
         "disabled": false,
         "settings": {}
       }
-    }
+    },
+    "giftwrap_rate_type": "flat"
   },
   "presets": {
     "Beauty": {

@@ -465,33 +465,8 @@
         </gift-wrapping>
       {%- endif -%}
 
-      {%- if settings.show_cart_note or settings.show_shipping_calculator or gift_wrapping != nil and cart.attributes.gift-wrapping -%}
+      {%- if settings.show_cart_note or settings.show_shipping_calculator -%}
         <div class="mini-cart__actions">
-          {%- if gift_wrapping != nil and cart.attributes.gift-wrapping -%}
-            <details class="mini-cart__action disclosure-has-popup">
-              <summary>
-                <span>
-                  {% render 'icon', icon: 'gift' %}
-                  {{ 'general.cart.gift_note.title' | t }}
-                </span>
-              </summary>
-              <div>
-                <button type="button" class="close" onclick="this.closest('details').querySelector('summary').click()">
-                  {% render 'icon', icon: 'close' %}
-                </button>
-                <label for="Gift-note">{{ 'general.cart.gift_note.caption' | t }}</label>
-                <gift-note class="mini-cart__note">
-                  <div class="field">
-                    <textarea class="text-area text-area--resize-vertical field__input" name="attributes[gift-note]" id="Gift-note">{{ cart.attributes.gift-note }}</textarea>
-                  </div>
-                  <div>
-                    <button class="button button--full-width" type="button" onclick="this.closest('details').querySelector('summary').click()">{{ 'general.cart.gift_note.button' | t }}</button>
-                  </div>
-                </gift-note>
-              </div>
-            </details>
-          {%- endif -%}
-
           {%- if settings.show_cart_note -%}
             <details class="mini-cart__action disclosure-has-popup">
               <summary>

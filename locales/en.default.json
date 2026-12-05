@@ -359,7 +359,7 @@
         "quantity": "Quantity"
       },
       "update": "Update",
-      "gift_wrapping_html": "For {{ price }} please wrap the products in this order.",
+      "gift_wrapping_html": "Gift wrapping ( +{{ price }} )",
       "gift_note_placeholder": "Gift message (free and optional)"
     },
     "footer": {

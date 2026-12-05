@@ -57,16 +57,6 @@
             </div>
             {% render 'icon', icon: 'checkmark', class: 'gift-wrapping__icon' %}
           </label>
-          {%- if cart.attributes.gift-wrapping -%}
-            <gift-note class="gift-wrapping__note">
-              <textarea
-                class="text-area text-area--resize-vertical field__input"
-                name="attributes[gift-note]"
-                id="gift-note"
-                placeholder="{{ 'sections.cart.gift_note_placeholder' | t }}"
-              >{{ cart.attributes.gift-note }}</textarea>
-            </gift-note>
-          {%- endif -%}
         </gift-wrapping>
       {%- endif -%}
 
