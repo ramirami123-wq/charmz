@@ -36,6 +36,7 @@
     {%- if gift_card_recipient_feature_active -%}
       {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
     {%- endif -%}
+    {%- render 'gift-wrap-checkbox', product: product -%}
     <div class="product-form__buttons">
       {%- if block.settings.show_quantity_selector -%}
         <div class="product-form__quantity">

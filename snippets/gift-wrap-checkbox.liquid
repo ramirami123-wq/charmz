@@ -1,0 +1,53 @@
+{%- comment -%}
+  Gift wrapping checkbox shown above Add to Cart.
+  Adds the "Gift Wrapping" product (handle: gift-wrapping) once, together with the item.
+{%- endcomment -%}
+{%- assign gw_product = all_products['gift-wrapping'] -%}
+{%- if gw_product != blank and gw_product.available and product.handle != 'gift-wrapping' and product.gift_card? == false -%}
+  {%- assign gw_variant = gw_product.selected_or_first_available_variant -%}
+  {%- assign gw_price = gw_variant.price | money -%}
+  <div class="gift-wrap-checkbox" data-gift-wrap-checkbox data-variant-id="{{ gw_variant.id }}">
+    <label class="gift-wrap-checkbox__label">
+      <input type="checkbox" class="gift-wrap-checkbox__input">
+      <span class="gift-wrap-checkbox__text">{{ 'sections.cart.gift_wrapping_html' | t: price: gw_price }}</span>
+    </label>
+  </div>
+  <style>
+    .gift-wrap-checkbox { margin: 0 0 1.2rem; }
+    .gift-wrap-checkbox__label { display: flex; align-items: center; gap: 1rem; cursor: pointer; font-size: 1.5rem; line-height: 1.3; }
+    .gift-wrap-checkbox__input { width: 2rem; height: 2rem; margin: 0; flex-shrink: 0; cursor: pointer; accent-color: currentColor; }
+  </style>
+  <script>
+    (function () {
+      var wrap = document.currentScript.previousElementSibling.previousElementSibling;
+      if (!wrap || !wrap.hasAttribute('data-gift-wrap-checkbox')) return;
+      var form = wrap.closest('form');
+      var box = wrap.querySelector('input[type="checkbox"]');
+      var variantId = parseInt(wrap.getAttribute('data-variant-id'), 10);
+      if (!form || !box) return;
+      form.addEventListener('submit', function (e) {
+        if (form.getAttribute('data-gw-done') === '1') { form.removeAttribute('data-gw-done'); return; }
+        if (!box.checked) return;
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        var submitter = e.submitter;
+        fetch('/cart.js', { headers: { Accept: 'application/json' } })
+          .then(function (r) { return r.json(); })
+          .then(function (cart) {
+            var has = cart.items.some(function (i) { return i.variant_id === variantId; });
+            if (has) return;
+            return fetch('/cart/add.js', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+              body: JSON.stringify({ id: variantId, quantity: 1 })
+            });
+          })
+          .catch(function () {})
+          .then(function () {
+            form.setAttribute('data-gw-done', '1');
+            if (form.requestSubmit) { form.requestSubmit(submitter || undefined); } else { form.submit(); }
+          });
+      }, true);
+    })();
+  </script>
+{%- endif -%}
