@@ -24,13 +24,15 @@
       var form = wrap.closest('form');
       var box = wrap.querySelector('input[type="checkbox"]');
       var variantId = parseInt(wrap.getAttribute('data-variant-id'), 10);
-      if (!form || !box) return;
-      form.addEventListener('submit', function (e) {
-        if (form.getAttribute('data-gw-done') === '1') { form.removeAttribute('data-gw-done'); return; }
+      var btn = form && form.querySelector('.product-form__submit');
+      if (!form || !box || !btn) return;
+      var passThrough = false;
+      window.addEventListener('click', function (e) {
+        if (!btn.contains(e.target)) return;
+        if (passThrough) { passThrough = false; return; }
         if (!box.checked) return;
         e.preventDefault();
         e.stopImmediatePropagation();
-        var submitter = e.submitter;
         fetch('/cart.js', { headers: { Accept: 'application/json' } })
           .then(function (r) { return r.json(); })
           .then(function (cart) {
@@ -43,10 +45,7 @@
             });
           })
           .catch(function () {})
-          .then(function () {
-            form.setAttribute('data-gw-done', '1');
-            if (form.requestSubmit) { form.requestSubmit(submitter || undefined); } else { form.submit(); }
-          });
+          .then(function () { passThrough = true; btn.click(); });
       }, true);
     })();
   </script>
