@@ -24,11 +24,13 @@
       var form = wrap.closest('form');
       var box = wrap.querySelector('input[type="checkbox"]');
       var variantId = parseInt(wrap.getAttribute('data-variant-id'), 10);
-      var btn = form && form.querySelector('.product-form__submit');
-      if (!form || !box || !btn) return;
+      var btn = null;
+      if (!form || !box) return;
       var passThrough = false;
       window.addEventListener('click', function (e) {
-        if (!btn.contains(e.target)) return;
+        var clicked = e.target.closest && e.target.closest('.product-form__submit');
+        if (!clicked || !form.contains(clicked)) return;
+        btn = clicked;
         if (passThrough) { passThrough = false; return; }
         if (!box.checked) return;
         e.preventDefault();
